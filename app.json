@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ChefDoku",
+    "slug": "chefdoku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "scheme": "chefdoku",
+    "splash": {
+      "backgroundColor": "#0b1220",
+      "resizeMode": "contain"
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.chefdoku.app" },
+    "android": { "package": "com.chefdoku.app" },
+    "web": { "bundler": "metro" }
+  }
+}

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#2b1b10"/>
+      <stop offset="100%" stop-color="#0e0a07"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1080" height="1920" fill="url(#bg)" />
+
+  <!-- Top bar -->
+  <g transform="translate(36,36)">
+    <rect x="0" y="0" width="84" height="84" rx="20" fill="#efe6d8" filter="url(#softShadow)" />
+    <text x="42" y="52" font-family="Arial" font-size="36" fill="#2c1b0d" text-anchor="middle">⟵</text>
+
+    <g transform="translate(120,6)">
+      <rect x="0" y="0" width="720" height="72" rx="36" fill="#51321a" stroke="#fce4a0" stroke-opacity="0.22" />
+      <g transform="translate(12,10)">
+        <rect x="0" y="0" width="52" height="52" rx="26" fill="#2b1b10" stroke="#f5d78a" stroke-opacity="0.3" />
+        <text x="26" y="36" font-size="18" text-anchor="middle" fill="#f5d78a">1</text>
+      </g>
+      <text x="120" y="40" font-family="Arial" font-size="20" fill="#f8f3e6">Chef XP</text>
+      <rect x="260" y="24" width="360" height="24" rx="12" fill="#2c1b0d" />
+      <rect x="260" y="24" width="120" height="24" rx="12" fill="#f5d78a" />
+      <text x="660" y="40" font-family="Arial" font-size="16" fill="#f5d78a" text-anchor="end">0 / 100</text>
+    </g>
+  </g>
+
+  <!-- Level Path panel -->
+  <g transform="translate(36,150)">
+    <rect x="0" y="0" width="1008" height="420" rx="36" fill="#3a2816" opacity="0.95" filter="url(#softShadow)" stroke="#f5d78a" stroke-opacity="0.08" />
+    <text x="40" y="56" font-family="Arial" font-size="28" fill="#fff2e6" font-weight="700">Level Path</text>
+
+    <!-- Grid tiles 2x2 -->
+    <g transform="translate(40,100)">
+      <!-- Tile 1 (selected) -->
+      <rect x="0" y="0" width="440" height="260" rx="26" fill="#2f2014" stroke="#f5d78a" stroke-width="4" stroke-opacity="0.45" filter="url(#softShadow)" />
+      <text x="80" y="80" font-size="52" fill="#9fdc9a">🌿</text>
+      <text x="40" y="150" font-family="Arial" font-size="22" fill="#fff2e6" font-weight="700">Garden Patch</text>
+      <text x="40" y="186" font-family="Arial" font-size="14" fill="#d9c9ae">Boards 1-5</text>
+
+      <!-- Tile 2 (locked) -->
+      <rect x="468" y="0" width="440" height="260" rx="26" fill="#2b1b10" opacity="0.78" />
+      <text x="548" y="80" font-size="52" fill="#d9c9ae">🌶️</text>
+      <text x="468" y="150" font-family="Arial" font-size="22" fill="#d9c9ae" font-weight="700">Spice Corner</text>
+      <text x="468" y="186" font-family="Arial" font-size="14" fill="#bfb39f">Boards 6-10 · Locked</text>
+
+      <!-- Tile 3 -->
+      <rect x="0" y="300" width="440" height="260" rx="26" fill="#2b1b10" opacity="0.9" />
+      <text x="80" y="380" font-size="52" fill="#ffd18a">🧀</text>
+      <text x="40" y="450" font-family="Arial" font-size="22" fill="#f8f3e6" font-weight="700">Dairy Station</text>
+      <text x="40" y="486" font-family="Arial" font-size="14" fill="#d9c9ae">Boards 16-20</text>
+
+      <!-- Tile 4 -->
+      <rect x="468" y="300" width="440" height="260" rx="26" fill="#2b1b10" opacity="0.9" />
+      <text x="548" y="380" font-size="52" fill="#ffd18a">🥖</text>
+      <text x="468" y="450" font-family="Arial" font-size="22" fill="#f8f3e6" font-weight="700">Bakery</text>
+      <text x="468" y="486" font-family="Arial" font-size="14" fill="#d9c9ae">Boards 21-25</text>
+    </g>
+  </g>
+
+  <!-- Board Details panel -->
+  <g transform="translate(36,600)">
+    <rect x="0" y="0" width="1008" height="1060" rx="36" fill="#0f0b08" opacity="0.96" stroke="#000" stroke-opacity="0.2" filter="url(#softShadow)" />
+    <g transform="translate(40,36)">
+      <text x="0" y="30" font-family="Arial" font-size="22" fill="#fff2e6" font-weight="700">Garden Patch</text>
+      <text x="0" y="58" font-family="Arial" font-size="14" fill="#d9c9ae">Boards 1-5 — Choose a board to preview its ingredients and then tap Play.</text>
+
+      <!-- Header actions -->
+      <g transform="translate(780,6)">
+        <rect x="0" y="0" width="44" height="44" rx="12" fill="#2b1b10" stroke="#cdb07a" stroke-opacity="0.12" />
+        <text x="22" y="30" text-anchor="middle" font-size="18" fill="#fff">⟳</text>
+        <rect x="0" y="60" width="44" height="44" rx="12" fill="#2b1b10" stroke="#cdb07a" stroke-opacity="0.12" />
+        <text x="22" y="90" text-anchor="middle" font-size="18" fill="#fff">⋯</text>
+      </g>
+
+      <!-- Board cards (scrollable) -->
+      <g transform="translate(0,110)">
+        <!-- Card 1 -->
+        <rect x="0" y="0" width="928" height="220" rx="26" fill="#2b2118" stroke="#3b2b1f" />
+        <rect x="18" y="18" width="110" height="110" rx="16" fill="#3b2a20" stroke="#bf9d5e" />
+        <text x="73" y="86" font-size="36" text-anchor="middle" fill="#fff2e6">1</text>
+        <g transform="translate(140,20)">
+          <text x="0" y="24" font-family="Arial" font-size="18" fill="#fff2e6" font-weight="700">Board 1</text>
+          <g transform="translate(0,34)">
+            <rect x="0" y="0" width="120" height="28" rx="14" fill="#20160f" stroke="#cfae74" />
+            <text x="60" y="20" text-anchor="middle" font-size="14" fill="#ffd18a">👩‍🍳 50 XP</text>
+          </g>
+          <text x="0" y="86" font-family="Arial" font-size="13" fill="#d9c9ae">Preview the board’s ingredient pool before entering.</text>
+          <!-- ingredient chips -->
+          <g transform="translate(0,112)">
+            <rect x="0" y="0" width="160" height="38" rx="18" fill="#372a20" stroke="#cbb07a" />
+            <text x="28" y="25" font-size="18">🥬</text>
+            <text x="64" y="24" font-family="Arial" font-size="14" fill="#fff2e6">Lettuce</text>
+
+            <rect x="176" y="0" width="140" height="38" rx="18" fill="#372a20" stroke="#cbb07a" />
+            <text x="204" y="25" font-size="18">🍅</text>
+            <text x="240" y="24" font-family="Arial" font-size="14" fill="#fff2e6">Tomato</text>
+          </g>
+        </g>
+
+        <!-- Card 2 (partially visible below to show scroll) -->
+        <rect x="0" y="260" width="928" height="220" rx="26" fill="#262019" stroke="#3b2b1f" />
+        <rect x="18" y="278" width="110" height="110" rx="16" fill="#3b2a20" stroke="#bf9d5e" />
+        <text x="73" y="346" font-size="36" text-anchor="middle" fill="#fff2e6">2</text>
+        <g transform="translate(140,278)">
+          <text x="0" y="24" font-family="Arial" font-size="18" fill="#fff2e6" font-weight="700">Board 2</text>
+          <g transform="translate(0,34)">
+            <rect x="0" y="0" width="120" height="28" rx="14" fill="#20160f" stroke="#cfae74" />
+            <text x="60" y="20" text-anchor="middle" font-size="14" fill="#ffd18a">👩‍🍳 55 XP</text>
+          </g>
+          <text x="0" y="86" font-family="Arial" font-size="13" fill="#d9c9ae">Slightly tougher ingredient pool with an extra rare item.</text>
+        </g>
+
+      </g>
+
+      <!-- Play CTA -->
+      <g transform="translate(660,900)">
+        <rect x="0" y="0" width="268" height="64" rx="20" fill="#f5d78a" />
+        <text x="134" y="42" font-family="Arial" font-size="18" fill="#2c1b0d" font-weight="900" text-anchor="middle">Play</text>
+      </g>
+
+    </g>
+  </g>
+
+  <!-- Footer action buttons (recipe/pantry/challenges) -->
+  <g transform="translate(36,1716)">
+    <g transform="translate(0,0)">
+      <rect x="0" y="0" width="324" height="136" rx="24" fill="#4b3624" stroke="#000" opacity="0.9" />
+      <text x="162" y="78" font-size="16" text-anchor="middle" fill="#fff2e6">Recipe Book</text>
+    </g>
+    <g transform="translate(344,0)">
+      <rect x="0" y="0" width="324" height="136" rx="24" fill="#4b3624" stroke="#000" opacity="0.9" />
+      <text x="162" y="78" font-size="16" text-anchor="middle" fill="#fff2e6">Pantry</text>
+    </g>
+    <g transform="translate(688,0)">
+      <rect x="0" y="0" width="324" height="136" rx="24" fill="#4b3624" stroke="#000" opacity="0.9" />
+      <text x="162" y="78" font-size="16" text-anchor="middle" fill="#fff2e6">Challenges</text>
+    </g>
+  </g>
+
+</svg>

@@ -1,0 +1,1 @@
+const { generatePuzzle, freshSeed } = require("./src/game/logic"); for (let level = 1; level <= 20; level++) { const seed = freshSeed() + level * 9973; try { generatePuzzle({ boardLevel: level, seed }); console.log("ok", level, seed); } catch (e) { console.error("fail", level, seed, e.message); process.exit(1); }} console.log("all ok");
